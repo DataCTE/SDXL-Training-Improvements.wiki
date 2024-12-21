@@ -4,7 +4,7 @@ This wiki serves as the central knowledge base for our research-focused SDXL tra
 
 ## Getting Started
 
-- [[Research Vision and Goals]] - Our framework's philosophy and objectives
+- [[[Research Guidelines]] - Our framework's philosophy and objectives
 - [[Development Setup]] - Environment configuration and project setup
 - [[Architecture Overview]] - System design and core components
 - [[Training Pipeline]] - Training methodology and process flow
