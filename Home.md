@@ -14,8 +14,7 @@ This wiki serves as the central knowledge base for our research-focused SDXL tra
 
 ### Core Concepts (In Development)
 - [[Understanding Flow Matching]] - Deep dive into flow matching principles
-- [[Zero Terminal SNR]] - Theory and implementation details
-- [[Dynamic Karras Scheduling]] - Advanced noise scheduling techniques
+- [[NovelAI V3 Methods]] - Theory and implementation details
 - [[Memory Optimization]] - Hardware accessibility improvements
 
 ### Implementation Details
