@@ -42,8 +42,8 @@ We welcome contributions to expand our documentation. Priority areas include:
 - Quality assessment methods
 - Development workflows
 
-> Note: Our documentation is actively expanding. Check the [[Research Vision and Goals]] to understand our direction and [[Research Guidelines and Contributions]] to get involved.
+> Note: Our documentation is actively expanding. Check the [[Research Guidelines]] to understand our direction and to get involved.
 
 ---
 
-*This wiki is actively maintained by the research community. All contributions should align with our established [[Research Guidelines and Contributions]].*
+*This wiki is actively maintained by the research community. All contributions should align with our established [Research Guidelines]].*
