@@ -4,7 +4,6 @@ This wiki serves as the central knowledge base for our research-focused SDXL tra
 
 ## Getting Started
 
-- [[Research Guidelines]] - Our framework's philosophy and objectives
 - [[Development Setup]] - Environment configuration and project setup
 - [[Architecture Overview]] - System design and core components
 - [[Training Pipeline]] - Training methodology and process flow
@@ -18,7 +17,7 @@ This wiki serves as the central knowledge base for our research-focused SDXL tra
 - [[Memory Optimization]] - Hardware accessibility improvements
 
 ### Implementation Details
-- [[Research Guidelines and Contributions]] - Standards and contribution process
+- [[Research Guidelines]] - Our framework's philosophy and objectives
 - [[Interactive Development]] - Developer-driven exploration approach
 
 ## Planned Documentation
