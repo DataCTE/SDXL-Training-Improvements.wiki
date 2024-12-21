@@ -29,3 +29,5 @@ Looking ahead, we envision expanding the boundaries of diffusion model training 
 The strength of our framework lies in its community of researchers and developers who contribute to its evolution. We actively foster collaboration through open development practices, comprehensive documentation, and regular knowledge exchange. This collaborative environment ensures that advances made by individual researchers benefit the entire community, accelerating the pace of innovation in diffusion model training.
 
 ---
+
+*See [[Training Pipeline]] for implementation details and [[Development Setup]] for getting started.*
